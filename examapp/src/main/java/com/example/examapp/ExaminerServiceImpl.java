@@ -10,7 +10,8 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Service
-public class ExaminerServiceImpl implements ExaminerService {
+public class
+ExaminerServiceImpl implements ExaminerService {
     private final QuestionService questionService;
 
     public ExaminerServiceImpl(QuestionService questionService) {

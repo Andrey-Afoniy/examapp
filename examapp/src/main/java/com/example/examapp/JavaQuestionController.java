@@ -26,7 +26,8 @@ public class JavaQuestionController {
     }
 
     @GetMapping
-    public Collection<Question> getAllQuestions() {
+    public Collection<Question>
+    getAllQuestions() {
         return javaQuestionService.getAll();
     }
 }
